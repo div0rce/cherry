@@ -1,4 +1,4 @@
-# Cherry
+<p align="center"><img src="docs/readme/banner.svg" alt="Cherry" width="100%"></p>
 
 A spending copilot: before a purchase, Cherry scores the merchant and amount against your cards and budgets, recommends which card to use, and tracks reward points for following the advice in a replayable ledger. It is advisory only and never fronts, proxies, or routes a payment.
 
@@ -12,6 +12,8 @@ A spending copilot: before a purchase, Cherry scores the merchant and amount aga
 - **187 test files**; CI runs guardrails, Node runtime tests, Next runtime tests, then lint, typecheck, and a production build.
 
 ## How it works
+
+<p align="center"><img src="docs/readme/how-it-works.svg" alt="Animated diagram, step by step: 1. You&#x27;re about to spend $22 at a restaurant. 2. The engine lists the moves it could suggest. 3. Any move that breaks a hard rule is dropped. 4. The rest are scored. The best one is the pick. 5. Follow it, and points enter the ledger as pending. 6. Verified points post. The rest get revoked." width="720"></p>
 
 ```mermaid
 flowchart LR
